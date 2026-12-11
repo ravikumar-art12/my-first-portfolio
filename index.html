@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ravi Kumar - Portfolio</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background-color: #1e293b;
+            color: white;
+            width: 300px;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .badge {
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .skills {
+            background-color: #334155;
+            padding: 10px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        button {
+            background-color: #22c55e;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            width: 100%;
+            cursor: pointer;
+        }
+        #message {
+            margin-top: 15px;
+            color: #4ade80;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <span class="badge">Future Software Engineer</span>
+        <h2>Ravi Kumar</h2>
+        <p style="color: #94a3b8; font-size: 14px;">Main zero se coding seekh raha hoon aur naye software bana raha hoon.</p>
+        
+        <div class="skills">
+            <strong>Meri Skills:</strong><br>
+            C | C++ | Java | DSA | HTML & CSS
+        </div>
+
+        <button onclick="samparkKarein()">Mujhse Sampark Karein</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function samparkKarein() {
+            document.getElementById("message").innerText = "Dhanyavaad! Aapka sandesh Ravi ko mil gaya hai.";
+        }
+    </script>
+
+</body>
+</html>
